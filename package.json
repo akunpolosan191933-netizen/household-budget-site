@@ -1,0 +1,9 @@
+{
+  "name": "household-budget-entry",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Household Budget Website for Keluarga Santoso",
+  "scripts": {
+    "start": "node main.ts"
+  }
+}
