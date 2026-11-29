@@ -1,6 +1,8 @@
 # DompetKu — Anggaran Rumah Tangga
 
-[![make.fun](https://make.fun/badge/competition/best-household-budget-site-20261126-1457)](https://make.fun/bounty/best-household-budget-site-20261126-1457) [![make.fun](https://make.fun/badge/entry/akunpolosan191933-netizen/household-budget-site)](https://github.com/akunpolosan191933-netizen/household-budget-site) [![make.fun](https://make.fun/badge/account/crisp-ibis-50)](https://make.fun/u/crisp-ibis-50)
+[![make.fun · best-household-budget-site-20261126-1457](https://make.fun/badge/best-household-budget-site-20261126-1457.svg)](https://make.fun/bounty/best-household-budget-site-20261126-1457?utm_source=github&utm_medium=readme&utm_campaign=best-household-budget-site-20261126-1457)
+[![rank](https://make.fun/badge/best-household-budget-site-20261126-1457/akunpolosan191933-netizen/household-budget-site/rank.svg)](https://make.fun/bounty/best-household-budget-site-20261126-1457/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-household-budget-site-20261126-1457)
+[![reward](https://make.fun/badge/best-household-budget-site-20261126-1457/akunpolosan191933-netizen/household-budget-site/reward.svg)](https://make.fun/bounty/best-household-budget-site-20261126-1457?utm_source=github&utm_medium=readme&utm_campaign=best-household-budget-site-20261126-1457)
 
 DompetKu adalah situs anggaran rumah tangga untuk Keluarga Santoso (November 2026): pemasukan Rp 9.700.000, pengeluaran Rp 7.845.000, sisa Rp 1.855.000. Semua angka dihitung dari satu dataset yang sama di app/data.js.
 
